@@ -1,0 +1,65 @@
+body {
+    height: 100%;
+    background: linear-gradient(#00a8e8, #003459);
+    text-align: center;
+}
+#todo-input {
+    height: 3rem;
+    width: 23rem;
+    border-radius: 2rem;
+    border: none;
+    padding-left: 3rem;
+    font-size: 1.6rem;
+    font-family: cursive;
+    margin-left: 13rem;
+}
+#add-btn {
+    height: 3rem;
+    width: 7rem;
+    border-radius: 1.3rem;
+    background-color: #08fa44;
+    font-family:serif;
+    font-size: 1.8rem ;
+    font-weight: 700;
+    margin-left: 3rem;
+}
+#todo-list {
+    display: flex;
+    align-items: start;
+    color: white;
+    flex-direction: column;
+    gap: 2.3rem;
+    font-size: 2.5rem;
+    margin: 70px;
+    padding-left: -3rem;
+}
+#list-box {
+    min-height: 100vh;
+    min-width: 60vw;
+    display: flex;
+    justify-content: center;
+    padding-left: 0rem;
+    margin-left: -20rem;
+    margin-top: 3rem;
+}
+.hed {
+    margin-top: 3rem;
+}
+.delbtn {
+    background-color: red;
+    height: 2rem;
+    width: 4rem;
+    border-radius: 0.7rem;
+    text-align: center;
+    align-self: self-end;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 800;
+    color: wheat;
+}
+
+#name {
+    font-size: 3rem;
+    color: #ffffff;
+    margin-top: 6rem;
+    margin-left: 2rem;
+}
